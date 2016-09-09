@@ -1,4 +1,4 @@
-* About WET-BOEW-MOODLE
+* WET-BOEW-MOODLE Docs
 * System Requirements
 * Download and Installation
 * Configuration
