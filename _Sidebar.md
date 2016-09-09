@@ -5,5 +5,6 @@
 * Updating WET-BOEW-MOODLE
 * Uninstallation
 * Security Considerations
+* FAQ
 * Moodle Tips and Related Links
 * changelog
